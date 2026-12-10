@@ -85,7 +85,7 @@ export const EXPERIENCE = [
 
 export const EDUCATION = [
   { when: "Class of 2026", title: "MS, Computer Science", org: "San José State University" },
-  { when: "Class of 2023", title: "BS, Computer Science & Engineering", org: "San José State University" },
+  { when: "Class of 2023", title: "BS, Research, Computer Science & Engineering", org: "San José State University" },
 ];
 
 export const SKILLS = [
