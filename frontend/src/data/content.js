@@ -95,7 +95,7 @@ export const SKILLS = [
   { k: "Front & Tools", v: ["React", "React Native", "Git", "Jupyter", "NVIDIA Jetson"] },
 ];
 
-export const MARQUEE = ["LLM fine-tuning", "computer vision", "chai on rainy days", "matcha on foggy mornings", "PyTorch", "cats > dogs", "edge AI", "iced coffee", "databases", "one more chapter"];
+export const MARQUEE = ["LLM fine-tuning", "forward deployed engineering", "AI agents", "RAG pipelines", "PyTorch", "LLM-as-judge evals", "edge AI", "customer discovery", "computer vision", "prototype to production"];
 
 export const BOOK_RECS = [
   { title: "Before the Coffee Gets Cold", author: "Toshikazu Kawaguchi", cover: "/assets/books/coffee_cold.jpg", color: "#F4A7B9" },
