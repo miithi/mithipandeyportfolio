@@ -1,6 +1,6 @@
 export const PROFILE = {
   name: "Mithi Pandey",
-  email: "mithi.pandey@sjsu.edu",
+  email: "pandeymithi08@gmail.com",
   linkedin: "https://linkedin.com/in/mithi-pandey",
   github: "https://github.com/miithi",
   instagram: "miithiiip",
