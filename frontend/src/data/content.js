@@ -79,14 +79,13 @@ export const EXPERIENCE = [
         org: "WithCyber",
         line: "Deployed and optimized open-weight LLMs (Llama, Mistral, Qwen) on NVIDIA Jetson edge hardware, and taught 100 students to run LLMs locally with Ollama.",
       },
-      {
-        when: "Aug 2020 to May 2026",
-        title: "BS + MS, Computer Science",
-        org: "San José State University",
-        line: "BS in Computer Science & Engineering (2023), MS in Computer Science (2026).",
-      },
     ],
   },
+];
+
+export const EDUCATION = [
+  { when: "Class of 2026", title: "MS, Computer Science", org: "San José State University" },
+  { when: "Class of 2023", title: "BS, Computer Science & Engineering", org: "San José State University" },
 ];
 
 export const SKILLS = [
