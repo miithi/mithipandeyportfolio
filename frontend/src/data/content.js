@@ -3,8 +3,8 @@ export const PROFILE = {
   email: "mithi.pandey@sjsu.edu",
   linkedin: "https://linkedin.com/in/mithi-pandey",
   github: "https://github.com/miithi",
-  instagram: "[your_instagram_handle]",
-  instagramUrl: "https://instagram.com/",
+  instagram: "miithiiip",
+  instagramUrl: "https://instagram.com/miithiiip",
 };
 
 export const PROJECTS = [
@@ -90,27 +90,25 @@ export const SKILLS = [
   { k: "Front & Tools", v: ["React", "React Native", "Git", "Jupyter", "NVIDIA Jetson"] },
 ];
 
-export const MARQUEE = ["LLM fine-tuning", "computer vision", "chai on rainy days", "PyTorch", "cats > dogs", "edge AI", "iced coffee", "databases", "one more chapter"];
+export const MARQUEE = ["LLM fine-tuning", "computer vision", "chai on rainy days", "matcha on foggy mornings", "PyTorch", "cats > dogs", "edge AI", "iced coffee", "databases", "one more chapter"];
 
 export const BOOK_RECS = [
-  { title: "[Book title]", author: "[Author]", note: "[Why you'd love it]", color: "#F4A7B9" },
-  { title: "[Book title]", author: "[Author]", note: "[Why you'd love it]", color: "#B9D4C2" },
-  { title: "[Book title]", author: "[Author]", note: "[Why you'd love it]", color: "#F3D9A4" },
-  { title: "[Book title]", author: "[Author]", note: "[Why you'd love it]", color: "#C9C3E6" },
+  { title: "Before the Coffee Gets Cold", author: "Toshikazu Kawaguchi", cover: "/assets/books/coffee_cold.jpg", color: "#F4A7B9" },
+  { title: "My Year of Rest and Relaxation", author: "Ottessa Moshfegh", cover: "/assets/books/rest_relax.jpg", color: "#B9D4C2" },
 ];
 
 export const TBR = [
-  { title: "[TBR book 1]", color: "#E28299", h: 92 },
-  { title: "[TBR book 2]", color: "#8FB59D", h: 80 },
-  { title: "[TBR book 3]", color: "#E9C06E", h: 98 },
-  { title: "[TBR book 4]", color: "#A59AD8", h: 86 },
-  { title: "[TBR book 5]", color: "#F4A7B9", h: 76 },
-  { title: "[TBR book 6]", color: "#7FA7C9", h: 94 },
+  { title: "Blue Sisters", author: "Coco Mellors", cover: "/assets/books/blue_sisters.jpg" },
+  { title: "Cleopatra and Frankenstein", author: "Coco Mellors", cover: "/assets/books/cleopatra.jpg" },
+  { title: "Picking Daisies on Sundays", author: "Liana Cincotti", cover: "/assets/books/picking_daisies.jpg" },
 ];
 
+const A = "https://customer-assets-wrfwihn1.emergentagent.net/job_weather-whiskers--6zsfskou/artifacts/";
+
 export const PHOTOS = [
-  { src: "/assets/caramel_photo.jpg", caption: "caramel, judging my reading choices" },
-  { src: null, caption: "[your photo here]", tint: "#F4A7B9" },
-  { src: null, caption: "[your photo here]", tint: "#B9D4C2" },
-  { src: null, caption: "[your photo here]", tint: "#F3D9A4" },
+  { src: `${A}11d736f8d4425950_IMG_9128%204.webp`, caption: "me + caramel, nap o'clock" },
+  { src: `${A}b5a88c899b3d19f0_IMG_3663.webp`, caption: "red door, good hair day" },
+  { src: `${A}829354d3f63fc2ee_IMG_3117.webp`, caption: "window seat, people watching" },
+  { src: `${A}a445eb4c1ca20bac_IMG_3680.webp`, caption: "golden hour twirl" },
+  { src: `${A}90c61d81793c0aab_IMG_1032.webp`, caption: "holiday lights season" },
 ];

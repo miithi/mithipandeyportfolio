@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { AnimatePresence, motion, useMotionValue, useSpring, useTransform } from "framer-motion";
 import { useMood } from "@/lib/mood";
+import { meowAndPurr } from "@/lib/meow";
 
 function Weatherfx({ mood }) {
   if (mood === "sunny") return (
@@ -11,6 +12,14 @@ function Weatherfx({ mood }) {
   if (mood === "rain") return (
     <div className="absolute inset-0 overflow-hidden rounded-full" aria-hidden="true">
       {Array.from({ length: 22 }).map((_, i) => <span key={i} className="raindrop" style={{ left: `${(i * 37) % 100}%`, top: `${(i * 13) % 40}%`, animationDelay: `${(i % 7) * 0.16}s` }} />)}
+    </div>
+  );
+  if (mood === "fog") return (
+    <div className="absolute inset-0 overflow-hidden rounded-full" aria-hidden="true">
+      {[18, 42, 66].map((top, i) => (
+        <motion.span key={top} className="absolute h-10 w-[70%] rounded-full bg-white/70 blur-md" style={{ top: `${top}%` }}
+          initial={{ x: i % 2 ? "60%" : "-30%" }} animate={{ x: i % 2 ? "-30%" : "60%" }} transition={{ duration: 9 + i * 2, repeat: Infinity, repeatType: "mirror", ease: "easeInOut" }} />
+      ))}
     </div>
   );
   return null;
@@ -29,6 +38,7 @@ export default function CatStage() {
     mx.set((e.clientX - r.left) / r.width - 0.5); my.set((e.clientY - r.top) / r.height - 0.5);
   };
   const pet = () => {
+    meowAndPurr();
     const id = Date.now();
     setHearts((h) => [...h.slice(-6), { id, x: -40 + Math.random() * 80 }]);
     setTimeout(() => setHearts((h) => h.filter((x) => x.id !== id)), 1400);
@@ -63,7 +73,7 @@ export default function CatStage() {
             initial={{ opacity: 1, y: 0, x: h.x, scale: 0.6 }} animate={{ opacity: 0, y: -140, scale: 1.3 }} transition={{ duration: 1.3 }}>♥</motion.span>
         ))}
       </AnimatePresence>
-      <span className="absolute bottom-[6%] left-[4%] -rotate-6 font-cute text-xl md:text-2xl">pet caramel ♡</span>
+      <span className="absolute bottom-[6%] left-[4%] -rotate-6 font-cute text-xl md:text-2xl">pet caramel ♡ <span className="text-base">(sound on)</span></span>
     </div>
   );
 }

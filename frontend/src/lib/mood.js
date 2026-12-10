@@ -5,6 +5,7 @@ export const MOODS = {
   sunny: { cat: "/assets/caramel_sunny.png", drink: "/assets/drink_iced.png", drinkName: "iced coffee", outfit: "her heart sunglasses", label: "Sunny" },
   rain: { cat: "/assets/caramel_rainy.png", drink: "/assets/drink_chai.png", drinkName: "masala chai", outfit: "her little umbrella", label: "Rainy" },
   cold: { cat: "/assets/caramel_cold.png", drink: "/assets/drink_hot.png", drinkName: "hot coffee", outfit: "her cozy sweater", label: "Chilly" },
+  fog: { cat: "/assets/caramel_fog.png", drink: "/assets/drink_matcha.png", drinkName: "a matcha latte", outfit: "her cozy striped scarf", label: "Foggy" },
   festive: { cat: "/assets/caramel_festive.png", drink: "/assets/drink_cocoa.png", drinkName: "hot cocoa", outfit: "a Santa hat + Christmas sweater", label: "Festive" },
 };
 
@@ -16,6 +17,7 @@ export const describe = (code) => (RAIN.has(code) ? "rainy" : DESC[code] ?? "clo
 const moodFrom = (w) => {
   if (!w) return "cold";
   if (RAIN.has(w.code)) return "rain";
+  if (w.code === 45 || w.code === 48) return "fog";
   if (w.tempF >= 68 || (w.tempF >= 60 && w.code <= 1)) return "sunny";
   return "cold";
 };

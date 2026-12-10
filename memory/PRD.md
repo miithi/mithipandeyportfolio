@@ -19,8 +19,13 @@ Weather always San Jose (Open-Meteo, no key); AI-generated cartoon Caramel per o
 - Pet-the-cat hearts, 3D tilt, scroll parallax, masked hero reveal, editorial marquee, cat-mug SVG logo/favicon
 - On the side: book recs grid, TBR shelf, swipeable photo stack, Instagram button
 
+## Implemented (2026-12-10, update 2)
+- Fog mood (Open-Meteo codes 45/48): Caramel in striped scarf + matcha latte, drifting fog wisps, "Fog" preview button
+- Pet Caramel plays a synthesized meow + purr (Web Audio, no files)
+- On the side filled: recs (Before the Coffee Gets Cold, My Year of Rest and Relaxation), TBR (Blue Sisters, Cleopatra and Frankenstein, Picking Daisies on Sundays) with real covers from Open Library saved in public/assets/books; 5 of Mithi's photos in swipe stack; Instagram @miithiiip
+
 ## Placeholders
-Book titles/authors/notes, TBR titles, 3 photo-stack images, Instagram handle — all in `src/data/content.js`.
+None remaining.
 
 ## Backlog
 - P1: Fill real books/TBR/photos/Instagram

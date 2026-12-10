@@ -1,7 +1,7 @@
 import { MapPin } from "lucide-react";
 import { useMood, useSanJoseTime, describe } from "@/lib/mood";
 
-const OPTS = [[null, "Live"], ["sunny", "Sun"], ["rain", "Rain"], ["cold", "Cold"]];
+const OPTS = [[null, "Live"], ["sunny", "Sun"], ["rain", "Rain"], ["fog", "Fog"], ["cold", "Cold"]];
 
 export default function WeatherCard() {
   const { weather, status, override, setOverride, festive, look, mood } = useMood();
