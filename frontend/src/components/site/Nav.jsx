@@ -43,14 +43,16 @@ function Lights() {
 export default function Nav() {
   const { pathname } = useLocation();
   const href = (id) => (pathname === "/" ? `#${id}` : `/#${id}`);
+  const toTop = () => (window.__lenis ? window.__lenis.scrollTo(0) : window.scrollTo({ top: 0, behavior: "smooth" }));
   return (
     <header data-testid="main-navbar" className="fixed inset-x-0 top-0 z-50 border-b hair bg-[var(--bg)]/80 backdrop-blur-xl" style={{ backgroundColor: "color-mix(in srgb, var(--bg) 82%, transparent)" }}>
       <nav className="mx-auto flex max-w-[1440px] items-center justify-between gap-3 px-5 py-3 md:px-10">
-        <Link to="/" data-testid="nav-link-home" className="flex items-center gap-2.5">
+        <Link to="/" onClick={toTop} data-testid="nav-logo-home" className="flex items-center gap-2.5">
           <Logo />
           <span className="font-mono text-xs uppercase tracking-[0.16em]">&lt;mithi pandey/&gt;</span>
         </Link>
         <div className="hidden items-center gap-7 lg:flex">
+          <Link to="/" onClick={toTop} data-testid="nav-link-home" className="font-mono text-xs uppercase tracking-[0.14em] transition-colors hover:text-[var(--pink-ink)]">Home</Link>
           {LINKS.map(([l, id]) => (
             <a key={id} href={href(id)} data-testid={`nav-link-${id}`} className="font-mono text-xs uppercase tracking-[0.14em] transition-colors hover:text-[var(--pink-ink)]">{l}</a>
           ))}
