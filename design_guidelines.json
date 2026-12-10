@@ -1,0 +1,259 @@
+{
+  "project_name": "Mithi's Portfolio - Editorial Editorial-Meets-Cozy Cat & Coffee",
+  "persona_and_style": {
+    "designer": "E1 Creative Designer",
+    "aesthetic": "DivyamR-inspired Swiss-editorial craftsmanship fused with playful cozy warmth (Caramel the cat + Coffee/Chai + San Jose dynamic weather + Festive Holiday switch)",
+    "archetype": "ARCHETYPE 1: ORGANIC & EARTHY / EDITORIAL CONTRAST with Soft Pink accent (#F4A7B9 & #E28299) replacing royal blue, resting on creamy linen background (#F6F3EC / #F1ECE2) and near-black typography (#17130E)",
+    "festive_mode": "Rich festive cranberry red (#A82828 / #C93B3B), pine forest green (#234E37), warm gold (#E6B04C), holiday lights, soft falling snow particles, Caramel wearing a Santa hat & knit reindeer sweater, hot cocoa mugs with marshmallows"
+  },
+  "colors": {
+    "default_mode": {
+      "background": "#F6F3EC",
+      "surface": "#FAF8F4",
+      "surface_card": "#EFECE4",
+      "foreground": "#17130E",
+      "foreground_muted": "#5C564E",
+      "accent_pink": "#F4A7B9",
+      "accent_pink_deep": "#E28299",
+      "accent_pink_soft": "#FCECEF",
+      "border_hairline": "rgba(23, 19, 14, 0.12)",
+      "border_subtle": "rgba(23, 19, 14, 0.08)",
+      "badge_bg": "#EDE8DE"
+    },
+    "festive_mode": {
+      "background": "#1A251D",
+      "surface": "#233328",
+      "surface_card": "#2C3E32",
+      "foreground": "#FAF6F0",
+      "foreground_muted": "#C2CCC4",
+      "accent_festive_red": "#E04848",
+      "accent_festive_gold": "#F3C068",
+      "accent_pink_festive": "#F8B4C4",
+      "border_hairline": "rgba(250, 246, 240, 0.14)",
+      "snow_particle": "#FFFFFF"
+    }
+  },
+  "typography": {
+    "font_family_heading": "Cabinet Grotesk, Clash Display, Syne, sans-serif",
+    "font_family_body": "Geist, Inter, system-ui, sans-serif",
+    "font_family_mono": "JetBrains Mono, SF Mono, Menlo, monospace",
+    "h1_hero": "text-4xl sm:text-5xl lg:text-6xl font-light tracking-tight uppercase leading-none",
+    "h2_section": "text-2xl sm:text-3xl lg:text-4xl font-normal tracking-tight uppercase",
+    "h3_subsection": "text-xl sm:text-2xl font-medium tracking-tight",
+    "label_overline": "font-mono text-xs uppercase tracking-[0.2em] text-foreground/60",
+    "body": "text-base leading-relaxed font-normal"
+  },
+  "weather_reaction_engine": {
+    "location": "San Jose, California (Latitude 37.7749, Longitude -122.4194 / 37.3382, -121.8863)",
+    "api": "Open-Meteo free API (https://api.open-meteo.com/v1/forecast?latitude=37.3382&longitude=-121.8863&current_weather=true)",
+    "states": {
+      "sunny_hot": {
+        "condition_trigger": "temperature > 24°C / 75°F or clear sunny weather code",
+        "caramel_outfit": "Cool cat in stylish black round sunglasses, pink bandana",
+        "drink": "Iced cold brew coffee with glass straw & condensation beads",
+        "badge": "Sunny San Jose / Iced Coffee Time"
+      },
+      "rainy": {
+        "condition_trigger": "weather code 51-67, 80-82, or manual toggle",
+        "caramel_outfit": "Holding a soft pink mini umbrella with raindrops dripping",
+        "drink": "Steaming terracotta cup of Masala Chai with star anise & cinnamon stick",
+        "badge": "Rainy SJ / Steaming Chai Mood"
+      },
+      "cold_chilly": {
+        "condition_trigger": "temperature < 15°C / 59°F or cloudy/foggy SJ breeze",
+        "caramel_outfit": "Snuggled in a chunky soft-pink cable knit turtleneck sweater",
+        "drink": "Warm ceramic mug of rich dark roast coffee with heart latte art",
+        "badge": "Crisp Bay Area Air / Fresh Hot Drip"
+      },
+      "festive": {
+        "condition_trigger": "Festive mode toggle switch = ON",
+        "caramel_outfit": "Festive Santa hat with white fluff pom-pom & cozy Nordic holiday sweater",
+        "drink": "Festive holiday mug of hot cocoa topped with fluffy marshmallows and candy cane",
+        "badge": "Holiday Magic / Hot Cocoa Season"
+      }
+    },
+    "manual_preview_control": "A compact floating pill widget or header widget allowing the viewer to manually test all weather modes [Auto/Live SJ, Sunny, Rain, Cold] alongside the Festive Switch."
+  },
+  "layout_and_sections": {
+    "global_nav": {
+      "type": "Crystal Glass Sticky Header (z-50, backdrop-blur-xl bg-background/85 border-b border-border_hairline)",
+      "items": [
+        "Brand Logo: 'MITHI' in sleek monospace with cute cat paw / coffee icon SVG",
+        "Nav links: [Selected Work, Experience, About, On The Side, Contact]",
+        "Weather Status Pill: Live SJ Weather & temperature indicator with quick switch dropdown",
+        "Festive Mode Toggle: Tactile toggle with snowflake/tree icon and candy-cane accent",
+        "Resume Button: 'Resume / CV' with download/view action"
+      ]
+    },
+    "hero_section": {
+      "style": "DivyamR tribute with dynamic modern twist. Massive editorial headline with masked line reveal.",
+      "components": [
+        "Overline: 'PRODUCT DESIGNER & CREATIVE ENGINEER — SAN JOSE, CA'",
+        "Main Headline: 'CRAFTING TACTILE DIGITAL EXPERIENCES WITH HEART & CODE.'",
+        "Caramel & Coffee Interactive Hero Canvas: Central interactive illustration card with animated SVG Caramel (tabby coat, white bib chest, pink nose) reacting to current weather + drink mug with rising steam or ice cube clinks.",
+        "Interactive petting interaction: Hovering Caramel purrs with animated heart notes",
+        "Editorial hairline ticker banner showing current tech stack & passions: 'REACT • INTERACTION DESIGN • TYPESCRIPT • FIGMA • COZY CAFES • CATS'"
+      ]
+    },
+    "selected_projects": {
+      "style": "Alternating high-impact editorial project rows with hairline borders, hover preview animations, tags in mono, and live demo / code links.",
+      "projects": [
+        {
+          "title": "Luminary Studio",
+          "category": "Design System & Web App",
+          "description": "An intuitive design intelligence platform built for creative teams to iterate with lightning speed.",
+          "tags": ["React", "Tailwind CSS", "Framer Motion", "Design System"],
+          "link": "https://github.com",
+          "color": "#F4A7B9"
+        },
+        {
+          "title": "Komorebi Reader",
+          "category": "Minimalist Reading App",
+          "description": "A distraction-free, typography-first e-reader for book collectors, ambient ambient soundscapes & book tracking.",
+          "tags": ["Full-Stack", "FastAPI", "Web Audio API", "Tailwind"],
+          "link": "https://github.com",
+          "color": "#E8B4B8"
+        },
+        {
+          "title": "Purrfect Brew",
+          "category": "IoT & Coffee Companion",
+          "description": "Smart brewing assistant correlating bean roast profiles, extraction temperatures, and cozy café ambient playlists.",
+          "tags": ["TypeScript", "Hardware API", "Mobile UX", "Figma"],
+          "link": "https://github.com",
+          "color": "#FAD2E1"
+        }
+      ]
+    },
+    "experience_timeline": {
+      "style": "Clean Swiss-grid hairline timeline with expandable project highlights and role duration.",
+      "roles": [
+        {
+          "role": "Senior Product Designer & Developer",
+          "company": "Horizon Labs — San Jose, CA",
+          "period": "2023 — Present",
+          "highlights": "Led end-to-end design systems and interactive web apps for 150k+ active users."
+        },
+        {
+          "role": "Frontend Creative Engineer",
+          "company": "Studio Tactile",
+          "period": "2021 — 2023",
+          "highlights": "Crafted award-winning marketing sites, micro-interactions, and accessible UI component libraries."
+        },
+        {
+          "role": "UI/UX & Graphic Designer",
+          "company": "Koa Digital",
+          "period": "2019 — 2021",
+          "highlights": "Visual identities, digital branding, and responsive web experiences for modern D2C consumer brands."
+        }
+      ]
+    },
+    "about_fit_check_section": {
+      "style": "Inspired by divyamr's 'fit check terminal' and photo marquee: horizontal scrolling polaroid strip of Mithi's daily life, coffee stops in the Bay Area, cat stickers, and a playful terminal card with quick facts.",
+      "facts": [
+        "Based in San Jose, California",
+        "Mom to Caramel the Tabby (Chief Purr Officer)",
+        "Daily ritual: 2 shots espresso or homemade cardamon chai",
+        "Stack: React, Next, Tailwind, Node, Python, Figma",
+        "Always reading 2 books at once"
+      ]
+    },
+    "on_the_side_page": {
+      "route": "/on-the-side",
+      "style": "Dedicated intimate cozy retreat page for books, TBR shelf, social media photo stack, and Instagram handle.",
+      "components": [
+        "Header with navigation back to Home + cozy coffee tag",
+        "Book Recommendations Grid: Curated favorites with personal micro-reviews, genre tags, and rating stars",
+        "Current TBR (To Be Read) Wooden Shelf: Interactive books that you can click to inspect reading progress and notes",
+        "Swipeable / draggable photo stack component: Visual cards showing Mithi's lifestyle, cafe visits, reading nooks, and social media content creation",
+        "Instagram Connect Card: '@mithi.reads' or '@mithicrafts' with direct interactive handle button and follower counter badge"
+      ]
+    },
+    "contact_and_footer": {
+      "style": "Massive typographic footer with contrast background, direct email copy button with toast feedback, LinkedIn, GitHub, Resume links.",
+      "socials": [
+        {"name": "GitHub", "url": "https://github.com", "testId": "social-github"},
+        {"name": "LinkedIn", "url": "https://linkedin.com", "testId": "social-linkedin"},
+        {"name": "Email", "url": "mailto:mithi.design@example.com", "testId": "social-email"},
+        {"name": "Resume", "url": "#resume", "testId": "social-resume"}
+      ]
+    }
+  },
+  "curated_image_assets": {
+    "cat_photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1529778873920-4da4926a72c2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHwxfHxjdXRlJTIwdGFiYnklMjBjYXR8ZW58MHx8fHwxNzk2ODk3MzM2fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Brown tabby kitten with white chest sitting on floor - real Caramel reference",
+        "use_case": "About section polaroid & On The Side photo stack"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHwzfHxjdXRlJTIwdGFiYnklMjBjYXR8ZW58MHx8fHwxNzk2ODk3MzM2fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Tabby cat resting on cozy couch",
+        "use_case": "Photo stack card 2"
+      }
+    ],
+    "coffee_and_lifestyle": [
+      {
+        "url": "https://images.unsplash.com/photo-1531752074002-abf991376d04?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwzfHxjb2ZmZWUlMjBtdWclMjBhZXN0aGV0aWN8ZW58MHx8fHwxNzk2ODk3MzM2fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Latte on wooden table next to magazine",
+        "use_case": "About fit-check marquee"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1673346061852-a8f19719d0d6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHw0fHxib29rcyUyMGNvZmZlZSUyMGFlc3RoZXRpY3xlbnwwfHx8fDE3OTY4OTczMzl8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Cup of coffee and open book with sunglasses on table",
+        "use_case": "On The Side page header background card"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1605187151664-9d89904d62d0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHwzfHxib29rcyUyMGNvZmZlZSUyMGFlc3RoZXRpY3xlbnwwfHx8fDE3OTY4OTczMzl8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "White ceramic coffee cup on cozy bed linen",
+        "use_case": "On The Side lifestyle stack"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1603950227760-e609ce8e15b4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwxfHxjb2ZmZWUlMjBtdWclMjBhZXN0aGV0aWN8ZW58MHx8fHwxNzk2ODk3MzM2fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Coffee cup on open novel page",
+        "use_case": "TBR Shelf reading detail"
+      }
+    ]
+  },
+  "interactive_components": {
+    "caramel_vector_illustrations": {
+      "description": "Handcrafted high-fidelity cute vector SVGs with dynamic outfit layers (Sunglasses, Umbrella with rain drops, Cozy cable sweater, and Santa Hat + Christmas knit) and cute blinking animation.",
+      "drinks": "Handcrafted cute mugs: Iced coffee cup with straw, Clay Chai cup with spice sprigs, Classic ceramic hot coffee with latte art, and Festive cocoa mug with marshmallows."
+    },
+    "photo_stack": {
+      "interaction": "Framer Motion drag-to-dismiss or click-to-cycle stack with 3D tilt and spring recoil",
+      "data_testid": "on-the-side-photo-stack"
+    },
+    "snow_generator": {
+      "description": "Subtle canvas/CSS floating snowflakes when festive mode is switched on"
+    }
+  },
+  "test_ids": {
+    "nav_bar": "main-navbar",
+    "nav_home": "nav-link-home",
+    "nav_projects": "nav-link-projects",
+    "nav_experience": "nav-link-experience",
+    "nav_about": "nav-link-about",
+    "nav_on_the_side": "nav-link-on-the-side",
+    "nav_contact": "nav-link-contact",
+    "festive_switch": "festive-mode-toggle",
+    "weather_manual_toggle": "weather-manual-toggle",
+    "weather_pill": "weather-status-pill",
+    "caramel_hero_avatar": "caramel-hero-avatar",
+    "drink_hero_mug": "drink-hero-mug",
+    "projects_container": "selected-projects-section",
+    "tbr_shelf": "tbr-bookshelf",
+    "photo_stack": "photo-stack-container",
+    "instagram_btn": "instagram-profile-button",
+    "email_copy_btn": "email-copy-button"
+  },
+  "instructions_to_main_agent": [
+    "Build the complete app in JavaScript (.js and .jsx files, NOT TypeScript/tsx).",
+    "Ensure both routes '/' (Main Portfolio) and '/on-the-side' ('On The Side' book recommendations, TBR shelf, swipeable Instagram photo stack) are fully implemented and accessible from the navbar and footer.",
+    "Replace royal blue with delicate soft pink (#F4A7B9 / #E28299) while maintaining the cream linen background (#F6F3EC) and Swiss hairline dividers (#17130E with 10% opacity).",
+    "Ensure the San Jose Open-Meteo weather fetch runs smoothly with fallback to Sunny, and provide the manual preview toggle buttons so the user can immediately test Sunny (sunglasses + iced coffee), Rain (umbrella + chai), Cold (sweater + hot coffee), and Festive (Santa hat + hot cocoa).",
+    "Implement the Festive Mode toggle: turns the background into deep festive pine/cranberry, triggers snowfall effect, and updates Caramel and coffee automatically.",
+    "Include every required data-testid from the test_ids map for robust automated testing.",
+    "Do NOT use transparent dropdown menus or modals without solid/blur background.",
+    "Ensure all buttons have explicit hover and active states with proper contrast."
+  ]
+}

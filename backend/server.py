@@ -11,6 +11,8 @@ from pathlib import Path
 from pydantic import BaseModel, Field, ConfigDict
 from typing import List
 import uuid
+import time
+import httpx
 from datetime import datetime, timezone
 
 
@@ -57,10 +59,30 @@ class StatusCheck(BaseModel):
 class StatusCheckCreate(BaseModel):
     client_name: str
 
-# Add your routes to the router instead of directly to app
 @api_router.get("/")
 async def root():
     return {"message": "Hello World"}
+
+
+_weather_cache = {"at": 0.0, "data": None}
+SJ_URL = ("https://api.open-meteo.com/v1/forecast?latitude=37.3382&longitude=-121.8863"
+          "&current=temperature_2m,weather_code,is_day&temperature_unit=fahrenheit&timezone=America%2FLos_Angeles")
+
+
+@api_router.get("/weather")
+async def weather():
+    if _weather_cache["data"] and time.time() - _weather_cache["at"] < 600:
+        return _weather_cache["data"]
+    try:
+        async with httpx.AsyncClient(timeout=8) as c:
+            cur = (await c.get(SJ_URL)).json()["current"]
+    except Exception as exc:
+        logging.getLogger(__name__).warning("weather fetch failed: %s", exc)
+        return _weather_cache["data"] or {"temp_f": None}
+    data = {"temp_f": round(cur["temperature_2m"]), "code": cur["weather_code"], "is_day": cur["is_day"],
+            "location": "San Jose, CA", "timezone": "America/Los_Angeles", "observed": cur.get("time")}
+    _weather_cache.update(at=time.time(), data=data)
+    return data
 
 @api_router.post("/status", response_model=StatusCheck)
 async def create_status_check(input: StatusCheckCreate):
