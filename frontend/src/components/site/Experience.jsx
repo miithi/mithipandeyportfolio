@@ -4,7 +4,7 @@ import { Rise, SectionHead } from "./Reveal";
 export default function Experience() {
   return (
     <section id="experience" data-testid="experience-section" className="mx-auto max-w-[1440px] px-5 py-20 md:px-10">
-      <SectionHead left="Work experience" right="2 tracks, 4 entries" />
+      <SectionHead left="Work experience" right={`2 tracks, ${EXPERIENCE.reduce((n, c) => n + c.roles.length, 0)} entries`} />
       <div className="grid md:grid-cols-2">
         {EXPERIENCE.map((col, ci) => (
           <div key={col.track} className={`pt-6 ${ci === 0 ? "md:border-r md:pr-10" : "md:pl-10"} hair`}>

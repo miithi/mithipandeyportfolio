@@ -68,6 +68,12 @@ export const EXPERIENCE = [
     track: "Industry",
     roles: [
       {
+        when: "Sep to Oct 2026, Contract",
+        title: "Forward Deployed Engineer",
+        org: "Stanford HAI, Upskilling Together Program",
+        line: "Completed 30 forward-deployed engineering scenarios with an AI agent (Claude): production-grade data integrations, dbt/SQL pipelines, a distributed rate limiter and a SCIM identity service. Benchmarked RAG pipelines, hardened tool-using agents against prompt injection, built LLM-as-judge suites and CI regression gates, and deployed a private model server with Terraform. Capped it with a timed final: customer discovery, a working Temporal prototype and a pitch in about an hour.",
+      },
+      {
         when: "May to Aug 2025, San Jose",
         title: "CyberAI Intern",
         org: "WithCyber",
