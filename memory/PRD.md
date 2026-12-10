@@ -31,3 +31,5 @@ None remaining.
 - P1: Fill real books/TBR/photos/Instagram
 - P1: Resume download link (resume contains phone number — confirm first)
 - P2: Project screenshots/links, hear-my-name audio, more weather states (fog/wind)
+
+- Dec 10, 2026: Added 4 more personal photos (Golden Gate, cafe, park, city-at-night) to the On the side photo stack (9 total), served from public asset URLs.

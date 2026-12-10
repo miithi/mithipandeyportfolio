@@ -111,4 +111,8 @@ export const PHOTOS = [
   { src: `${A}829354d3f63fc2ee_IMG_3117.webp`, caption: "window seat, people watching" },
   { src: `${A}a445eb4c1ca20bac_IMG_3680.webp`, caption: "golden hour twirl" },
   { src: `${A}90c61d81793c0aab_IMG_1032.webp`, caption: "holiday lights season" },
+  { src: `${A}e17bed8ab3971495_249e2be9-ef34-4f78-9f68-fc3918f09bb1.webp`, caption: "golden gate, golden hour" },
+  { src: `${A}0f7ce784562ecb58_IMG_0906.webp`, caption: "café corner, cozy knit" },
+  { src: `${A}c60400688770b8fb_IMG_4318.webp`, caption: "sunny day on the grass" },
+  { src: `${A}2d335e687f229e4b_fqs%202025-11-16%20172040.583%202.webp`, caption: "city lights on film" },
 ];
