@@ -19,7 +19,7 @@ export default function Hero() {
           </h1>
           <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.9, duration: 0.8 }}
             className="mt-6 max-w-lg font-mono text-sm leading-relaxed text-[var(--muted)]">
-            // I fine-tune LLMs, teach computers to see, and build databases — usually with a cat on my keyboard and a cup of something warm.
+            // I fine-tune LLMs and build AI systems that actually ship — usually with a cat on my keyboard and a cup of something warm.
           </motion.p>
         </div>
         <motion.div className="lg:col-start-2 lg:row-span-2 lg:row-start-1" style={{ y }} initial={{ opacity: 0, scale: 0.92 }} animate={{ opacity: 1, scale: 1 }} transition={{ delay: 0.4, duration: 1.2, ease: [0.19, 1, 0.22, 1] }}>
