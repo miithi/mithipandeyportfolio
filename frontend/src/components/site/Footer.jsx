@@ -18,7 +18,6 @@ export default function Footer() {
         <button onClick={copy} data-testid="email-copy-button" className="group mt-10 flex w-full items-center justify-between gap-4 text-left">
           <span>
             <span className="block font-display text-[clamp(2rem,7.5vw,7rem)] font-extrabold uppercase leading-none tracking-tight transition-colors group-hover:text-[var(--pink-ink)]">Coffee chat<span className="text-[var(--pink)]">?</span></span>
-            <span data-testid="footer-email-text" className="mt-4 block font-mono text-xs tracking-[0.08em] text-[var(--muted)] md:text-sm">{PROFILE.email}</span>
           </span>
           <Copy className="shrink-0 transition-transform group-hover:rotate-12" />
         </button>
