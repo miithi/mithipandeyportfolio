@@ -2,8 +2,8 @@ import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import Hero from "@/components/site/Hero";
 import Marquee from "@/components/site/Marquee";
-import Projects from "@/components/site/Projects";
-import Experience from "@/components/site/Experience";
+import PageLinks from "@/components/site/PageLinks";
+import Education from "@/components/site/Education";
 import About from "@/components/site/About";
 
 export default function Home() {
@@ -21,8 +21,8 @@ export default function Home() {
     <main>
       <Hero />
       <Marquee />
-      <Projects />
-      <Experience />
+      <PageLinks />
+      <Education />
       <About />
     </main>
   );

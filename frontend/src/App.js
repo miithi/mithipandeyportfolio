@@ -8,6 +8,8 @@ import Snow from "@/components/site/Snow";
 import Footer from "@/components/site/Footer";
 import Home from "@/pages/Home";
 import OnTheSide from "@/pages/OnTheSide";
+import Work from "@/pages/Work";
+import ExperiencePage from "@/pages/ExperiencePage";
 
 function SmoothScroll() {
   const { pathname } = useLocation();
@@ -36,6 +38,8 @@ function App() {
           <Nav />
           <Routes>
             <Route path="/" element={<Home />} />
+            <Route path="/work" element={<Work />} />
+            <Route path="/experience" element={<ExperiencePage />} />
             <Route path="/on-the-side" element={<OnTheSide />} />
           </Routes>
           <Footer />

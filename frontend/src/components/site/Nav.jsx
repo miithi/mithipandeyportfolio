@@ -5,7 +5,7 @@ import { Logo } from "./Logo";
 import { useMood } from "@/lib/mood";
 import { PROFILE } from "@/data/content";
 
-const LINKS = [["Work", "work"], ["Experience", "experience"], ["About", "about"]];
+const LINKS = [["Projects", "work", "/work"], ["Experience", "experience", "/experience"], ["About", "about", "/#about"]];
 
 function FestiveSwitch() {
   const { festive, setFestive } = useMood();
@@ -42,7 +42,6 @@ function Lights() {
 
 export default function Nav() {
   const { pathname } = useLocation();
-  const href = (id) => (pathname === "/" ? `#${id}` : `/#${id}`);
   const toTop = () => (window.__lenis ? window.__lenis.scrollTo(0) : window.scrollTo({ top: 0, behavior: "smooth" }));
   return (
     <header data-testid="main-navbar" className="fixed inset-x-0 top-0 z-50 border-b hair bg-[var(--bg)]/80 backdrop-blur-xl" style={{ backgroundColor: "color-mix(in srgb, var(--bg) 82%, transparent)" }}>
@@ -53,8 +52,8 @@ export default function Nav() {
         </Link>
         <div className="hidden items-center gap-7 lg:flex">
           <Link to="/" onClick={toTop} data-testid="nav-link-home" className="font-mono text-xs uppercase tracking-[0.14em] transition-colors hover:text-[var(--pink-ink)]">Home</Link>
-          {LINKS.map(([l, id]) => (
-            <a key={id} href={href(id)} data-testid={`nav-link-${id}`} className="font-mono text-xs uppercase tracking-[0.14em] transition-colors hover:text-[var(--pink-ink)]">{l}</a>
+          {LINKS.map(([l, id, to]) => (
+            <Link key={id} to={to} data-testid={`nav-link-${id}`} className={`font-mono text-xs uppercase tracking-[0.14em] transition-colors hover:text-[var(--pink-ink)] ${pathname === to ? "text-[var(--pink-ink)]" : ""}`}>{l}</Link>
           ))}
           <Link to="/on-the-side" data-testid="nav-link-on-the-side" className="flex items-center gap-1.5 rounded-full bg-[var(--pink-soft)] px-3 py-1.5 font-mono text-xs uppercase tracking-[0.14em] transition-transform hover:-rotate-2">
             <BookHeart size={14} /> On the side
