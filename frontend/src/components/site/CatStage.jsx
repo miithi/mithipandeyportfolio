@@ -3,6 +3,14 @@ import { AnimatePresence, motion, useMotionValue, useSpring, useTransform } from
 import { useMood } from "@/lib/mood";
 import { meowAndPurr } from "@/lib/meow";
 
+const WORDS = ["meow", "mew!", "mrrraow~"];
+const FONTS = [
+  "font-cute text-4xl font-bold",
+  "font-display text-2xl font-extrabold uppercase tracking-tight",
+  "font-mono text-lg lowercase tracking-[0.2em]",
+  "font-display text-3xl italic",
+];
+
 function Weatherfx({ mood }) {
   if (mood === "sunny") return (
     <svg className="spin-slow absolute inset-0 m-auto h-[115%] w-[115%] opacity-60" viewBox="0 0 200 200" aria-hidden="true">
@@ -38,9 +46,9 @@ export default function CatStage() {
     mx.set((e.clientX - r.left) / r.width - 0.5); my.set((e.clientY - r.top) / r.height - 0.5);
   };
   const pet = () => {
-    meowAndPurr();
+    const kind = meowAndPurr();
     const id = Date.now();
-    setHearts((h) => [...h.slice(-6), { id, x: -40 + Math.random() * 80 }]);
+    setHearts((h) => [...h.slice(-6), { id, x: -40 + Math.random() * 80, word: WORDS[kind], font: FONTS[Math.floor(Math.random() * FONTS.length)] }]);
     setTimeout(() => setHearts((h) => h.filter((x) => x.id !== id)), 1400);
   };
 
@@ -69,11 +77,16 @@ export default function CatStage() {
       </motion.div>
       <AnimatePresence>
         {hearts.map((h) => (
-          <motion.span key={h.id} className="pointer-events-none absolute left-1/2 top-[30%] text-3xl text-[var(--pink-ink)]"
-            initial={{ opacity: 1, y: 0, x: h.x, scale: 0.6 }} animate={{ opacity: 0, y: -140, scale: 1.3 }} transition={{ duration: 1.3 }}>♥</motion.span>
+          <motion.span key={h.id} data-testid="meow-pop" className="pointer-events-none absolute left-1/2 top-[30%] z-20 flex items-center gap-2 whitespace-nowrap text-[var(--pink-ink)]"
+            initial={{ opacity: 1, y: 0, x: h.x, scale: 0.6, rotate: h.x / 6 }} animate={{ opacity: 0, y: -140, scale: 1.3 }} transition={{ duration: 1.3 }}>
+            <span className="text-3xl">♥</span><span className={h.font}>{h.word}</span>
+          </motion.span>
         ))}
       </AnimatePresence>
-      <span className="absolute bottom-[6%] left-[4%] -rotate-6 font-cute text-xl md:text-2xl">pet caramel ♡ <span className="text-base">(sound on)</span></span>
+      <motion.span data-testid="tap-me-hint" aria-hidden="true" animate={{ y: [0, -8, 0], rotate: [-8, -4, -8] }} transition={{ duration: 1.8, repeat: Infinity, ease: "easeInOut" }}
+        className="pointer-events-none absolute left-0 top-[4%] z-20 rounded-full border-2 border-[#17130E] bg-white px-4 py-1 font-cute text-3xl leading-tight text-[#17130E] shadow-[4px_4px_0_#17130E] md:text-4xl">
+        Tap me! <span className="text-[var(--pink-ink)]">♡</span>
+      </motion.span>
     </div>
   );
 }

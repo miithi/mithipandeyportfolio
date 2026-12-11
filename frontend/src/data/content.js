@@ -11,7 +11,7 @@ export const PROJECTS = [
   {
     id: "artifact",
     title: "Artifact Detection",
-    meta: "Master's thesis · finding history in the dirt",
+    meta: "Master's thesis · archaeological artifact detection",
     tech: ["PyTorch", "Faster R-CNN", "Computer Vision"],
     stat: "87%",
     statLabel: "mAP across 6 artifact classes",

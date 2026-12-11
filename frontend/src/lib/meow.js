@@ -8,25 +8,41 @@ const getCtx = () => {
   return ctx;
 };
 
-function meow(ac, t0) {
-  const pitch = 0.9 + Math.random() * 0.25;
+const KINDS = [
+  { type: "sawtooth", from: 420, peak: 780, to: 380, dur: 0.65, vowel: [900, 1800, 700] },
+  { type: "square", from: 760, peak: 1150, to: 880, dur: 0.28, vowel: [1500, 2400, 1700] },
+  { type: "sawtooth", from: 300, peak: 620, to: 240, dur: 1.05, vowel: [650, 1500, 520], wobble: 7 },
+];
+
+function meow(ac, t0, k) {
+  const pitch = 0.92 + Math.random() * 0.2;
+  const rise = k.dur * 0.3;
   const osc = ac.createOscillator();
-  osc.type = "sawtooth";
-  osc.frequency.setValueAtTime(420 * pitch, t0);
-  osc.frequency.linearRampToValueAtTime(780 * pitch, t0 + 0.18);
-  osc.frequency.exponentialRampToValueAtTime(380 * pitch, t0 + 0.6);
+  osc.type = k.type;
+  osc.frequency.setValueAtTime(k.from * pitch, t0);
+  osc.frequency.linearRampToValueAtTime(k.peak * pitch, t0 + rise);
+  osc.frequency.exponentialRampToValueAtTime(k.to * pitch, t0 + k.dur);
+  if (k.wobble) {
+    const lfo = ac.createOscillator();
+    lfo.frequency.value = k.wobble;
+    const depth = ac.createGain();
+    depth.gain.value = 22;
+    lfo.connect(depth).connect(osc.frequency);
+    lfo.start(t0); lfo.stop(t0 + k.dur);
+  }
   const f1 = ac.createBiquadFilter();
   f1.type = "bandpass"; f1.Q.value = 6;
-  f1.frequency.setValueAtTime(900, t0);
-  f1.frequency.linearRampToValueAtTime(1800, t0 + 0.2);
-  f1.frequency.linearRampToValueAtTime(700, t0 + 0.6);
+  f1.frequency.setValueAtTime(k.vowel[0], t0);
+  f1.frequency.linearRampToValueAtTime(k.vowel[1], t0 + rise);
+  f1.frequency.linearRampToValueAtTime(k.vowel[2], t0 + k.dur);
+  const peak = k.type === "square" ? 0.12 : 0.22;
   const g = ac.createGain();
   g.gain.setValueAtTime(0.0001, t0);
-  g.gain.exponentialRampToValueAtTime(0.22, t0 + 0.06);
-  g.gain.setValueAtTime(0.22, t0 + 0.3);
-  g.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.65);
+  g.gain.exponentialRampToValueAtTime(peak, t0 + 0.05);
+  g.gain.setValueAtTime(peak, t0 + k.dur * 0.5);
+  g.gain.exponentialRampToValueAtTime(0.0001, t0 + k.dur);
   osc.connect(f1).connect(g).connect(ac.destination);
-  osc.start(t0); osc.stop(t0 + 0.7);
+  osc.start(t0); osc.stop(t0 + k.dur + 0.05);
 }
 
 function purr(ac, t0, dur = 1.6) {
@@ -50,10 +66,16 @@ function purr(ac, t0, dur = 1.6) {
   osc.start(t0); lfo.start(t0); osc.stop(t0 + dur); lfo.stop(t0 + dur);
 }
 
+let last = -1;
+
 export function meowAndPurr() {
+  let i = Math.floor(Math.random() * KINDS.length);
+  if (i === last) i = (i + 1) % KINDS.length;
+  last = i;
   const ac = getCtx();
-  if (!ac) return;
+  if (!ac) return i;
   const t = ac.currentTime + 0.02;
-  meow(ac, t);
-  purr(ac, t + 0.55);
+  meow(ac, t, KINDS[i]);
+  purr(ac, t + KINDS[i].dur - 0.1);
+  return i;
 }
