@@ -15,7 +15,7 @@ export const PROJECTS = [
     tech: ["PyTorch", "Faster R-CNN", "Computer Vision"],
     stat: "87%",
     statLabel: "mAP across 6 artifact classes",
-    line: "An end-to-end Faster R-CNN (ResNet-50 FPN) pipeline that spots and classifies artifacts in excavation imagery, with a CLAHE + gray-world + gamma preprocessing stage. Presented at SJSU Research Week 2026; paper at AIXSET 2026.",
+    line: "An end-to-end Faster R-CNN (ResNet-50 FPN) pipeline that spots and classifies artifacts in excavation imagery, with a computer vision preprocessing stage (CLAHE + Gray-World White Balance + Mild-Gamma Correction). Presented at SJSU Research Week 2026; along with a paper at IEEE AIxSET 2026.",
   },
   {
     id: "hyperdb",
