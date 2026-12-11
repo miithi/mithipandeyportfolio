@@ -35,3 +35,4 @@ None remaining.
 - Dec 10, 2026: Added 4 more personal photos (Golden Gate, cafe, park, city-at-night) to the On the side photo stack (9 total), served from public asset URLs.
 
 - Dec 11, 2026: Split site into pages: / (hero, marquee, Projects/Experience link tiles, Education "Where I built my foundation", About), /work (projects), /experience (research + industry roles), /on-the-side. Nav: Home, Projects, Experience, About, On the side. Also: Stanford HAI FDE role, Tap me badge + 3 meow variants, weather card relabel, site title "miiithiii", email pandeymithi08@gmail.com.
+- Dec 11, 2026: /work now lists 10 projects. /experience is a single newest-first horizontal timeline of 4 role blocks (no research/industry split) with 8 draggable stickers (drinks + strawberry pastries, assets in public/assets/stickers).

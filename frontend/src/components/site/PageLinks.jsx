@@ -3,10 +3,9 @@ import { ArrowUpRight } from "lucide-react";
 import { EXPERIENCE, PROJECTS } from "@/data/content";
 import { Rise } from "./Reveal";
 
-const roles = EXPERIENCE.reduce((n, c) => n + c.roles.length, 0);
 const PAGES = [
   { to: "/work", id: "work", title: "Projects", note: `${PROJECTS.length} things I built` },
-  { to: "/experience", id: "experience", title: "Experience", note: `${roles} roles, research + industry` },
+  { to: "/experience", id: "experience", title: "Experience", note: `${EXPERIENCE.length} roles so far` },
 ];
 
 export default function PageLinks() {

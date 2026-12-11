@@ -102,38 +102,32 @@ export const PROJECTS = [
 
 export const EXPERIENCE = [
   {
-    track: "Research",
-    roles: [
-      {
-        when: "May 2025 to May 2026, San Jose",
-        title: "ML Research Assistant",
-        org: "San José State University",
-        line: "LoRA fine-tuning workflows for LLMs across 3 tasks (~99% fewer trainable params) and an LLM pipeline that screened 1,000+ papers for a bibliometric study.",
-      },
-      {
-        when: "Sep 2022 to May 2023, San Jose",
-        title: "ML Student Researcher",
-        org: "Project Engineering Success, SJSU",
-        line: "A CNN-based beam-selection model for 5G NR networks across 3 MIMO scenarios, presented at SJSU Research Week 2023.",
-      },
-    ],
+    when: "Sep to Oct 2026",
+    where: "Contract",
+    title: "Forward Deployed Engineer",
+    org: "Stanford HAI, Upskilling Together Program",
+    line: "Completed 30 forward-deployed engineering scenarios with an AI agent (Claude): production-grade data integrations, dbt/SQL pipelines, a distributed rate limiter and a SCIM identity service. Benchmarked RAG pipelines, hardened tool-using agents against prompt injection, built LLM-as-judge suites and CI regression gates, and deployed a private model server with Terraform. Capped it with a timed final: customer discovery, a working Temporal prototype and a pitch in about an hour.",
   },
   {
-    track: "Industry",
-    roles: [
-      {
-        when: "Sep to Oct 2026, Contract",
-        title: "Forward Deployed Engineer",
-        org: "Stanford HAI, Upskilling Together Program",
-        line: "Completed 30 forward-deployed engineering scenarios with an AI agent (Claude): production-grade data integrations, dbt/SQL pipelines, a distributed rate limiter and a SCIM identity service. Benchmarked RAG pipelines, hardened tool-using agents against prompt injection, built LLM-as-judge suites and CI regression gates, and deployed a private model server with Terraform. Capped it with a timed final: customer discovery, a working Temporal prototype and a pitch in about an hour.",
-      },
-      {
-        when: "May to Aug 2025, San Jose",
-        title: "CyberAI Intern",
-        org: "WithCyber",
-        line: "Deployed and optimized open-weight LLMs (Llama, Mistral, Qwen) on NVIDIA Jetson edge hardware, and taught 100 students to run LLMs locally with Ollama.",
-      },
-    ],
+    when: "May 2025 to May 2026",
+    where: "San Jose",
+    title: "ML Research Assistant",
+    org: "San José State University",
+    line: "LoRA fine-tuning workflows for LLMs across 3 tasks (~99% fewer trainable params) and an LLM pipeline that screened 1,000+ papers for a bibliometric study.",
+  },
+  {
+    when: "May to Aug 2025",
+    where: "San Jose",
+    title: "CyberAI Intern",
+    org: "WithCyber",
+    line: "Deployed and optimized open-weight LLMs (Llama, Mistral, Qwen) on NVIDIA Jetson edge hardware, and taught 100 students to run LLMs locally with Ollama.",
+  },
+  {
+    when: "Sep 2022 to May 2023",
+    where: "San Jose",
+    title: "ML Student Researcher",
+    org: "Project Engineering Success, SJSU",
+    line: "A CNN-based beam-selection model for 5G NR networks across 3 MIMO scenarios, presented at SJSU Research Week 2023.",
   },
 ];
 
