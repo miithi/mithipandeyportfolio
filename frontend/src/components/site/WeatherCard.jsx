@@ -39,7 +39,7 @@ export default function WeatherCard() {
           );
         })}
       </div>
-      {festive && mood === "festive" && <p className="mt-2 font-cute text-lg text-[var(--pink-ink)]">festive mode is on — cocoa for everyone!</p>}
+      {festive && mood === "festive" && <p className="mt-2 font-cute text-lg text-[var(--pink-ink)]">festive mode is on, cocoa for everyone!</p>}
     </div>
   );
 }

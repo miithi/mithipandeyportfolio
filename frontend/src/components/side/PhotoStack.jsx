@@ -36,7 +36,7 @@ export default function PhotoStack() {
       <div>
         <p className="font-cute text-2xl text-[var(--pink-ink)]">swipe the stack →</p>
         <h3 className="mt-2 font-display text-4xl font-bold uppercase tracking-tight md:text-5xl">I also make little things for the internet.</h3>
-        <p className="mt-4 max-w-md text-[var(--muted)]">Books, cafés, Caramel cameos — it all ends up on my Instagram.</p>
+        <p className="mt-4 max-w-md text-[var(--muted)]">Books, cafés, Caramel cameos: it all ends up on my Instagram.</p>
         <div className="mt-6 flex flex-wrap gap-3">
           <a href={PROFILE.instagramUrl} target="_blank" rel="noreferrer" data-testid="instagram-profile-button"
             className="flex items-center gap-2 rounded-full bg-[var(--ink)] px-5 py-3 font-mono text-xs uppercase tracking-[0.12em] text-[var(--bg)] transition-transform hover:-translate-y-0.5">

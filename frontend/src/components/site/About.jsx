@@ -35,7 +35,7 @@ export default function About() {
           <div className="overflow-hidden rounded-[2rem] border hair bg-[var(--surface)]">
             <div className="flex items-center gap-1.5 border-b hair px-4 py-3">
               <i className="h-2.5 w-2.5 rounded-full bg-[#E28299]" /><i className="h-2.5 w-2.5 rounded-full bg-[#F3C068]" /><i className="h-2.5 w-2.5 rounded-full bg-[#8FB59D]" />
-              <span className="ml-3 font-mono text-[11px] text-[var(--muted)]">caramel.jpeg — the real one</span>
+              <span className="ml-3 font-mono text-[11px] text-[var(--muted)]">caramel.jpeg, the real one</span>
             </div>
             <div className="aspect-[4/5] overflow-hidden" style={{ clipPath: "inset(0 round 0 0 2rem 2rem)" }}>
               <motion.img whileHover={{ scale: 1.06 }} transition={{ duration: 0.8 }} src="/assets/caramel_photo.jpg" alt="Caramel, Mithi's grey tabby, lying sideways and staring at the camera" className="h-full w-full object-cover" style={{ objectPosition: "35% 50%" }} data-testid="caramel-photo" />

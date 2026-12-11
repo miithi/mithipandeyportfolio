@@ -31,9 +31,9 @@ export const PROJECTS = [
     title: "Glasses Finder",
     meta: "A mobile app that finds your glasses for you",
     tech: ["React Native", "Expo", "iOS / Android"],
-    stat: "4–6",
+    stat: "4 to 6",
     statLabel: "reference photos to learn your pair",
-    line: "Enroll a few photos of your glasses from different angles, then scan the room through the live camera — it plays an audio alert when they're found.",
+    line: "Enroll a few photos of your glasses from different angles, then scan the room through the live camera. It plays an audio alert when they're found.",
   },
   {
     id: "graph",

@@ -10,7 +10,7 @@ const LINKS = [
 ];
 
 export default function Footer() {
-  const copy = () => { navigator.clipboard?.writeText(PROFILE.email); toast("Email copied — talk soon!"); };
+  const copy = () => { navigator.clipboard?.writeText(PROFILE.email); toast("Email copied, talk soon!"); };
   return (
     <footer id="contact" data-testid="contact-footer" className="mx-auto max-w-[1440px] px-5 pb-10 pt-24 md:px-10">
       <div className="flex items-baseline justify-between border-b hair pb-5"><span className="label">Say hi</span><span className="label">Usually replies with a cat gif</span></div>

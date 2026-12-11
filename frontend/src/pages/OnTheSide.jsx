@@ -16,7 +16,7 @@ export default function OnTheSide() {
         <motion.img src={look.cat} alt="Caramel" initial={{ opacity: 0, rotate: -20, y: 30 }} animate={{ opacity: 1, rotate: -6, y: 0 }} transition={{ delay: 0.6, type: "spring", stiffness: 120 }}
           className="w-32 justify-self-end md:w-48" />
       </div>
-      <p className="mt-6 max-w-xl text-lg text-[var(--muted)]">When I'm not training models, I'm reading — usually with Caramel asleep on the page I need.</p>
+      <p className="mt-6 max-w-xl text-lg text-[var(--muted)]">When I'm not training models, I'm reading, usually with Caramel asleep on the page I need.</p>
 
       <section className="mt-24" data-testid="book-recs-section">
         <SectionHead left="Books I'd hand you" right={"recs ♡"} />
