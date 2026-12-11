@@ -8,9 +8,9 @@ function Plate({ p, i }) {
     <motion.figure whileHover={{ rotate: i % 2 ? 1.2 : -1.2, scale: 1.015 }} transition={{ type: "spring", stiffness: 200, damping: 18 }}
       className="relative flex aspect-[16/10] flex-col justify-between overflow-hidden rounded-2xl bg-[var(--surface)] p-6 md:p-8">
       <div className="absolute -right-10 -top-10 h-48 w-48 rounded-full bg-[var(--pink)] opacity-70 transition-colors duration-700" />
-      <span className="label relative">0{i + 1} / 0{PROJECTS.length}</span>
+      <span className="label relative">{String(i + 1).padStart(2, "0")} / {String(PROJECTS.length).padStart(2, "0")}</span>
       <div className="relative">
-        <p className="font-display text-[clamp(3rem,7vw,6rem)] font-extrabold leading-none tracking-tight">{p.stat}</p>
+        <p className={`font-display font-extrabold leading-none tracking-tight ${p.stat.length > 6 ? "text-[clamp(2rem,4.5vw,4rem)]" : "text-[clamp(3rem,7vw,6rem)]"}`}>{p.stat}</p>
         <p className="mt-2 font-mono text-xs uppercase tracking-[0.12em] text-[var(--muted)]">{p.statLabel}</p>
       </div>
     </motion.figure>
