@@ -4,6 +4,9 @@ const SHELF_W = 170;
 const SHELF_H = 46;
 const CAT_R = 30;
 const BOOK_R = 22;
+const CAT_PULL = 9;
+const CAT_MAX_SPEED = 620;
+const CORNER = 75;
 const COLORS = ["#F29FB5", "#9CC27E", "#B98557", "#86B4DC"];
 const rand = (a, b) => a + Math.random() * (b - a);
 
@@ -100,11 +103,11 @@ export function step(g, laser, dt) {
 
   const cat = g.cat;
   const slick = g.puddles.some((p) => Math.hypot(p.x - cat.x, p.y - cat.y) < 46);
-  if (laser.on) { cat.vx += (laser.x - cat.x) * 14 * dt; cat.vy += (laser.y - cat.y) * 14 * dt; }
+  if (laser.on) { cat.vx += (laser.x - cat.x) * CAT_PULL * dt; cat.vy += (laser.y - cat.y) * CAT_PULL * dt; }
   const drag = Math.exp(-(slick ? 0.2 : g.damp) * dt);
   cat.vx *= drag; cat.vy *= drag;
   const sp = Math.hypot(cat.vx, cat.vy);
-  if (sp > 900) { cat.vx *= 900 / sp; cat.vy *= 900 / sp; }
+  if (sp > CAT_MAX_SPEED) { cat.vx *= CAT_MAX_SPEED / sp; cat.vy *= CAT_MAX_SPEED / sp; }
   cat.x += cat.vx * dt; cat.y += cat.vy * dt;
   walls(cat, CAT_R, 0.4);
 
@@ -132,6 +135,14 @@ export function step(g, laser, dt) {
     b.x += b.vx * dt; b.y += b.vy * dt; b.a += b.spin * dt;
     if (shelve(g, b)) return false;
     walls(b, BOOK_R, 0.6);
+    const left = b.x < CORNER, top = b.y < CORNER;
+    const cornered = (left || b.x > W - CORNER) && (top || b.y > H - CORNER);
+    b.stuck = cornered ? (b.stuck || 0) + dt : 0;
+    if (b.stuck > 1.2) {
+      b.x = left ? W - 130 : 130; b.y = top ? H - 130 : 130;
+      b.vx = 0; b.vy = 0; b.stuck = 0;
+      pop(g, b.x, b.y - 30, "unstuck!");
+    }
     return true;
   });
 
