@@ -137,7 +137,7 @@ export function step(g, laser, dt) {
     walls(b, BOOK_R, 0.6);
     const left = b.x < CORNER, top = b.y < CORNER;
     const cornered = (left || b.x > W - CORNER) && (top || b.y > H - CORNER);
-    b.stuck = cornered ? (b.stuck || 0) + dt : 0;
+    b.stuck = cornered && Math.hypot(b.vx, b.vy) < 40 ? (b.stuck || 0) + dt : 0;
     if (b.stuck > 1.2) {
       b.x = left ? W - 130 : 130; b.y = top ? H - 130 : 130;
       b.vx = 0; b.vy = 0; b.stuck = 0;
@@ -146,6 +146,7 @@ export function step(g, laser, dt) {
     return true;
   });
 
+  if (g.time <= 0) { g.time = 0; g.status = "over"; return; }
   if (!g.books.length) {
     const bonus = Math.ceil(g.time) * 10;
     g.score += bonus;
