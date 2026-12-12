@@ -20,7 +20,7 @@ export default function About() {
             I just wrapped my <strong className="text-[var(--ink)]">MS in Computer Science</strong> at <strong className="text-[var(--ink)]">San José State</strong>. I work where <strong className="text-[var(--ink)]">machine learning</strong> meets real systems, such as fine-tuning LLMs, running them on tiny edge devices, teaching models, building systems for interdisciplinary fields and publishing my work!
           </p>
           <p className="mt-4 max-w-xl text-lg leading-relaxed text-[var(--muted)]">
-            <strong className="text-[var(--ink)]">Off the keyboard</strong>, I'm a cat person through and through (meet Caramel →), I pick my drink by the weather, and I'm always one chapter into a book. <Link to="/on-the-side" data-testid="about-on-the-side-link" className="font-cute text-xl text-[var(--pink-ink)] underline decoration-wavy underline-offset-4">peek at my bookshelf</Link>
+            <strong className="text-[var(--ink)]">Off the keyboard</strong>, I'm a cat person through and through (meet Caramel →), sipping drinks according to the weather with a book in hand. <Link to="/on-the-side" data-testid="about-on-the-side-link" className="font-cute text-xl text-[var(--pink-ink)] underline decoration-wavy underline-offset-4">peek at my bookshelf</Link>
           </p>
           <div className="mt-10 grid grid-cols-2 gap-3">
             {SKILLS.map((s) => (

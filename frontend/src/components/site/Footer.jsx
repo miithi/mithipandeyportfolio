@@ -32,7 +32,7 @@ export default function Footer() {
       </div>
       <div className="mt-16 flex flex-wrap justify-between gap-3 border-t hair pt-6">
         <span className="label">© 2026 Mithi Pandey</span>
-        <span className="label">Made with chai, coffee & cat hair</span>
+        <span className="label">Made with Caramel's emotional support</span>
       </div>
     </footer>
   );

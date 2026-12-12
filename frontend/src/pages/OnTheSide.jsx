@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { MaskLines, Rise, SectionHead } from "@/components/site/Reveal";
 import { BookRecs, TbrShelf } from "@/components/side/Books";
 import PhotoStack from "@/components/side/PhotoStack";
+import CatGame from "@/components/side/CatGame";
 import { useMood } from "@/lib/mood";
 
 export default function OnTheSide() {
@@ -32,6 +33,7 @@ export default function OnTheSide() {
         <SectionHead left="Off-screen, on-screen" right="Instagram" />
         <div className="mt-12"><PhotoStack /></div>
       </section>
+      <CatGame />
     </main>
   );
 }
